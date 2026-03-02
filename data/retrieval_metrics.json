@@ -1,0 +1,11 @@
+{
+  "n_queries": 65,
+  "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "hit_at_k": {
+    "Hit@1": 0.9385,
+    "Hit@3": 0.9538,
+    "Hit@5": 0.9692,
+    "Hit@10": 1.0
+  },
+  "MRR": 0.9537
+}
