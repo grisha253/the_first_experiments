@@ -1,0 +1,5 @@
+label,embedder,n,Hit@1,nDCG@1,Hit@3,nDCG@3,Hit@5,nDCG@5,Hit@10,nDCG@10,MRR,n_chunks,seconds
+paraphrase-multilingual-MiniLM-L12-v2,sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2,65,0.9077,0.9077,0.9692,0.9425,0.9846,0.9491,0.9846,0.9491,0.9372,65,13.2
+paraphrase-multilingual-mpnet-base-v2,sentence-transformers/paraphrase-multilingual-mpnet-base-v2,65,0.9385,0.9385,0.9846,0.9656,1.0,0.9722,1.0,0.9722,0.9628,65,8.9
+multilingual-e5-base,intfloat/multilingual-e5-base,65,0.9846,0.9846,1.0,0.9943,1.0,0.9943,1.0,0.9943,0.9923,65,12.9
+bm25+lemma,BM25 (lemmatized),65,0.9692,0.9692,1.0,0.9866,1.0,0.9866,1.0,0.9866,0.9821,65,0.8

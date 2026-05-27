@@ -1,0 +1,50 @@
+[
+  {
+    "label": "e5-base (no rerank)",
+    "reranker": "none",
+    "n": 65,
+    "Hit@1": 0.9846,
+    "nDCG@1": 0.9846,
+    "Hit@3": 1.0,
+    "nDCG@3": 0.9943,
+    "Hit@5": 1.0,
+    "nDCG@5": 0.9943,
+    "Hit@10": 1.0,
+    "nDCG@10": 0.9943,
+    "MRR": 0.9923,
+    "n_chunks": 65,
+    "seconds": 18.4
+  },
+  {
+    "label": "e5-base + ms-marco-MiniLM-L-6-v2",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "n": 65,
+    "Hit@1": 0.6769,
+    "nDCG@1": 0.6769,
+    "Hit@3": 0.8615,
+    "nDCG@3": 0.7934,
+    "Hit@5": 0.9231,
+    "nDCG@5": 0.8186,
+    "Hit@10": 0.9846,
+    "nDCG@10": 0.8398,
+    "MRR": 0.7926,
+    "n_chunks": 65,
+    "seconds": 67.0
+  },
+  {
+    "label": "e5-base + bge-reranker-v2-m3",
+    "reranker": "BAAI/bge-reranker-v2-m3",
+    "n": 65,
+    "Hit@1": 0.9846,
+    "nDCG@1": 0.9846,
+    "Hit@3": 1.0,
+    "nDCG@3": 0.9943,
+    "Hit@5": 1.0,
+    "nDCG@5": 0.9943,
+    "Hit@10": 1.0,
+    "nDCG@10": 0.9943,
+    "MRR": 0.9923,
+    "n_chunks": 65,
+    "seconds": 494.3
+  }
+]

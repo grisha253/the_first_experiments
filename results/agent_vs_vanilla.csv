@@ -1,0 +1,5 @@
+system,dataset,Hit@1,nDCG@5,Hit@3,avg_tool_calls,nDCG@1,avg_iters,Hit@10,Hit@5,MRR,nDCG@3,nDCG@10,avg_seconds,n
+vanilla,original,1.0,1.0,1.0,,1.0,,1.0,1.0,1.0,1.0,1.0,,30
+vanilla,paraphrases,0.7,0.8374,0.9,,0.7,,1.0,0.9667,0.7992,0.8087,0.8486,,30
+agent,original,1.0,1.0,1.0,1.0,1.0,2.0,1.0,1.0,1.0,1.0,1.0,9.98,30
+agent,paraphrases,0.7,0.8374,0.9,1.03,0.7,2.03,0.9667,0.9667,0.7944,0.8087,0.8374,15.38,30

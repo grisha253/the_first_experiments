@@ -1,0 +1,4 @@
+label,reranker,n,Hit@1,nDCG@1,Hit@3,nDCG@3,Hit@5,nDCG@5,Hit@10,nDCG@10,MRR,n_chunks,seconds
+e5-base (no rerank),none,65,0.9846,0.9846,1.0,0.9943,1.0,0.9943,1.0,0.9943,0.9923,65,18.4
+e5-base + ms-marco-MiniLM-L-6-v2,cross-encoder/ms-marco-MiniLM-L-6-v2,65,0.6769,0.6769,0.8615,0.7934,0.9231,0.8186,0.9846,0.8398,0.7926,65,67.0
+e5-base + bge-reranker-v2-m3,BAAI/bge-reranker-v2-m3,65,0.9846,0.9846,1.0,0.9943,1.0,0.9943,1.0,0.9943,0.9923,65,494.3

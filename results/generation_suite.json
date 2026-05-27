@@ -1,0 +1,26 @@
+[
+  {
+    "faith_avg": 1.0,
+    "rel_avg": 0.138,
+    "corr_avg": 0.037,
+    "sim_avg": 0.792,
+    "n": 30,
+    "label": "no_context"
+  },
+  {
+    "faith_avg": 0.693,
+    "rel_avg": 0.537,
+    "corr_avg": 0.537,
+    "sim_avg": 0.895,
+    "n": 30,
+    "label": "e5_base"
+  },
+  {
+    "faith_avg": 0.741,
+    "rel_avg": 0.63,
+    "corr_avg": 0.554,
+    "sim_avg": 0.9,
+    "n": 30,
+    "label": "e5_bge_rerank"
+  }
+]
