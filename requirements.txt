@@ -1,2 +1,7 @@
 chromadb>=0.4.0
+nltk>=3.8.0
+numpy>=1.24.0
+pymorphy3>=2.0.0
+pymorphy3-dicts-ru>=2.4.0
+rank_bm25>=0.2.0
 sentence-transformers>=2.2.0
